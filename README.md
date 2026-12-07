@@ -9,6 +9,9 @@ Python • FastAPI • PHP • Laravel • CodeIgniter • MySQL • PostgreSQL 
 
 **Expertise:**  
 REST APIs • Backend Architecture • Database Optimization • PHP to FastAPI Migration • CRON Jobs
+Experienced in AI-assisted software development using ChatGPT, Claude, Gemini and GitHub Copilot for application development, code generation, debugging, architecture planning and productivity improvement. Hands-on experience building AI-powered SaaS applications 
 
 ### 🔗 Connect
 [LinkedIn](https://www.linkedin.com/in/nagesh-gavhane/) • [GitHub](https://github.com/Nagesh2911)
+
+
